@@ -1,0 +1,111 @@
+16:40:36 - Starting servent [4|localhost|1501]
+16:40:36 - Pausing for 500 ms
+16:40:36 - Pausing for 10000 ms
+Snepsot zapocet
+16:40:38 - Sending message [Sender:4|Master:4|LLY_MARKER|Receiver:3|mkno:1]
+16:40:38 - Sending message [Sender:4|Master:4|LLY_MARKER|Receiver:5|mkno:1]
+16:40:38 - Got message [s:5|id:19|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:17|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:34|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:2|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:31|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:30|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:45|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:5|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:43|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:6|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:47|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:29|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:49|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:7|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:16|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:28|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:18|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:133|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:105|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:52|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:134|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:100|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:101|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:119|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:116|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:146|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:127|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:58|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:87|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:141|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:97|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:66|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:90|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:76|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:147|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:73|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:132|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:118|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:59|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:108|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:122|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:85|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:84|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:99|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:77|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:69|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:68|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:55|t:TRANSACTION|r:4|mkno:0]
+16:40:38 - Got message [s:5|id:115|t:TRANSACTION|r:4|mkno:0]
+16:40:39 - Got message [s:5|id:140|t:TRANSACTION|r:4|mkno:0]
+16:40:40 - Got message [s:5|id:154|t:LLY_RETURN_VALUES|r:4|mkno:1]
+RETURN VALUE ID BORDER SET[]
+Ne postoje ne obradjene crvene poruke, nastavljamo.
+16:40:40 - Got message [Sender:9|Values for:[9]|LLY_ROUNDS|Receiver:4|Blank:false|roundNumber:0]
+Paznja, idBorderSet je prazan
+16:40:41 - Got message [s:3|id:3|t:LLY_RETURN_VALUES|r:4|mkno:1]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[9]
+RETURN VALUE ID BORDER SET[9]
+RETURN VALUE ID BORDER SET[9]
+RETURN VALUE ID BORDER SET[9]
+Primili smo za svu decu{3=true, 5=true}
+Poslali smo svoj deci{3=true, 5=true}
+SALJEMO ID BORDER SET[9]
+Prva rudna
+idBorderset:[9] round:0
+idBorderset:[9] round:1
+ne sadrzi kljuc 1
+Ne postoje ne obradjene crvene poruke, nastavljamo.
+16:40:41 - Sending message [Sender:4|Values for:[4]|LLY_ROUNDS|Receiver:9|Blank:false|roundNumber:0]
+16:40:41 - Sending message [Sender:4|Values for:None|LLY_ROUNDS|Receiver:9|Blank:true|roundNumber:1]
+16:40:41 - Got message [Sender:9|Values for:None|LLY_ROUNDS|Receiver:4|Blank:true|roundNumber:1]
+U REGIONU POSTOJI 8
+U REGIONU POSTOJI 9
+Usli smo u poslednju rudnu
+POSTOJI VREDNOST ZA 0
+POSTOJI VREDNOST ZA 1
+POSTOJI VREDNOST ZA 2
+POSTOJI VREDNOST ZA 3
+POSTOJI VREDNOST ZA 4
+POSTOJI VREDNOST ZA 5
+POSTOJI VREDNOST ZA 6
+POSTOJI VREDNOST ZA 7
+POSTOJI VREDNOST ZA 8
+POSTOJI VREDNOST ZA 9
+16:40:41 - Got message [Sender:9|Values for:None|LLY_ROUNDS|Receiver:4|Blank:true|roundNumber:2]
+Nismo primili poruke od svih regiona, cuvamo poruku i izlazimo iz funkcije
+16:40:42 - Sending message [Sender:4|Values for:None|LLY_ROUNDS|Receiver:9|Blank:true|roundNumber:2]
+0: 188	1: 410	2: 1829	3: 1325	4: 1268	5: 443	
+
+6: 1558	7: 1266	8: 408	9: 1305	U sistemu se nalazi ukupno 10000 bitkejkova
+16:40:46 - Pausing for 10000 ms
+16:40:47 - Got message [Sender:3|Master:9|LLY_MARKER|Receiver:4|mkno:2]
+Master nam nije definisan, cvor 4, cvor 3 postaje roditelj
+16:40:47 - Sending message [Sender:4|Master:9|LLY_MARKER|Receiver:5|mkno:2]
+16:40:48 - Got message [Sender:5|Master:9|LLY_MARKER|Receiver:4|mkno:2]
+Dobili smo poruku od istog mastera, treba tell da odgovorimo 
+16:40:48 - Got message [s:5|id:157|t:LLY_TELL|r:4|mkno:2]
+Primili smo za svu decu{5=true}
+Poslali smo svoj deci{5=true}
+SALJEMO ID BORDER SET[]
+16:40:48 - Sending message [s:4|id:7|t:LLY_TELL|r:5|mkno:2]
+16:40:48 - Sending message [s:4|id:8|t:LLY_RETURN_VALUES|r:3|mkno:2]
+16:40:56 - Stopping...

@@ -1,0 +1,229 @@
+16:40:36 - Starting servent [9|localhost|1903]
+16:40:37 - Pausing for 500 ms
+16:40:37 - Pausing for 8000 ms
+Snepsot zapocet
+16:40:38 - Got message [s:8|id:87|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:57|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:19|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Sending message [Sender:9|Master:9|LLY_MARKER|Receiver:8|mkno:1]
+16:40:38 - Got message [s:8|id:54|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:2|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:79|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:15|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:27|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:39|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:91|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:89|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:75|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:77|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:43|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:29|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:4|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:31|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:51|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:95|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:8|t:TRANSACTION|r:9|mkno:0]
+16:40:38 - Got message [s:8|id:85|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:73|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:37|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:67|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:33|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:35|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:25|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:17|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:47|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:61|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:11|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:6|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:21|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:13|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:97|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:10|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:69|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:81|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:55|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:65|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:46|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:41|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:99|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:63|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:71|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:83|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:23|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:93|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:59|t:TRANSACTION|r:9|mkno:0]
+16:40:39 - Got message [s:8|id:50|t:TRANSACTION|r:9|mkno:0]
+16:40:40 - Got message [s:8|id:102|t:LLY_RETURN_VALUES|r:9|mkno:1]
+RETURN VALUE ID BORDER SET[4]
+Primili smo za svu decu{8=true}
+Poslali smo svoj deci{8=true}
+SALJEMO ID BORDER SET[4]
+Prva rudna
+idBorderset:[4] round:0
+ne sadrzi kljuc 0
+Ne postoje ne obradjene crvene poruke, nastavljamo.
+16:40:40 - Sending message [Sender:9|Values for:[9]|LLY_ROUNDS|Receiver:4|Blank:false|roundNumber:0]
+16:40:41 - Got message [Sender:4|Values for:[4]|LLY_ROUNDS|Receiver:9|Blank:false|roundNumber:0]
+idBorderset:[4] round:0
+16:40:41 - Got message [Sender:4|Values for:None|LLY_ROUNDS|Receiver:9|Blank:true|roundNumber:1]
+U REGIONU POSTOJI 0
+U REGIONU POSTOJI 1
+U REGIONU POSTOJI 2
+U REGIONU POSTOJI 3
+U REGIONU POSTOJI 4
+U REGIONU POSTOJI 5
+U REGIONU POSTOJI 6
+U REGIONU POSTOJI 7
+Usli smo u poslednju rudnu
+POSTOJI VREDNOST ZA 0
+POSTOJI VREDNOST ZA 1
+POSTOJI VREDNOST ZA 2
+POSTOJI VREDNOST ZA 3
+POSTOJI VREDNOST ZA 4
+POSTOJI VREDNOST ZA 5
+POSTOJI VREDNOST ZA 6
+POSTOJI VREDNOST ZA 7
+POSTOJI VREDNOST ZA 8
+POSTOJI VREDNOST ZA 9
+16:40:41 - Sending message [Sender:9|Values for:None|LLY_ROUNDS|Receiver:4|Blank:true|roundNumber:1]
+16:40:41 - Sending message [Sender:9|Values for:None|LLY_ROUNDS|Receiver:4|Blank:true|roundNumber:2]
+16:40:42 - Got message [Sender:4|Values for:None|LLY_ROUNDS|Receiver:9|Blank:true|roundNumber:2]
+Nismo primili poruke od svih regiona, cuvamo poruku i izlazimo iz funkcije
+0: 188	1: 410	2: 1829	3: 1325	4: 1268	5: 443	
+
+6: 1558	7: 1266	8: 408	9: 1305	U sistemu se nalazi ukupno 10000 bitkejkova
+16:40:45 - Pausing for 10000 ms
+16:40:45 - Sending message [s:9|id:6|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:46|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:11|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:32|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:8|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:33|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:22|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:10|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:37|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:14|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:21|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:50|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:44|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:48|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:30|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:29|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:42|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:24|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:34|t:TRANSACTION|r:8|mkno:1]
+16:40:45 - Sending message [s:9|id:53|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:27|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:40|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:43|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:16|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:23|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:20|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:15|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:19|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:25|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:17|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:5|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:41|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:13|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:51|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:9|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:47|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:18|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:26|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:45|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:52|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:36|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:12|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:7|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:28|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:35|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:54|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:39|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:31|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:49|t:TRANSACTION|r:8|mkno:1]
+16:40:46 - Sending message [s:9|id:38|t:TRANSACTION|r:8|mkno:1]
+Snepsot zapocet
+16:40:46 - Sending message [Sender:9|Master:9|LLY_MARKER|Receiver:8|mkno:2]
+16:40:49 - Got message [s:8|id:104|t:LLY_RETURN_VALUES|r:9|mkno:2]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+RETURN VALUE ID BORDER SET[]
+Primili smo za svu decu{8=true}
+Poslali smo svoj deci{8=true}
+SALJEMO ID BORDER SET[]
+[] Id border set
+Mi smo jedini zacetnik
+Paznja, idBorderSet je prazan
+Usli smo u poslednju rudnu
+POSTOJI VREDNOST ZA 0
+POSTOJI VREDNOST ZA 1
+POSTOJI VREDNOST ZA 2
+POSTOJI VREDNOST ZA 3
+POSTOJI VREDNOST ZA 4
+POSTOJI VREDNOST ZA 5
+POSTOJI VREDNOST ZA 6
+POSTOJI VREDNOST ZA 7
+POSTOJI VREDNOST ZA 8
+POSTOJI VREDNOST ZA 9
+Ne postoje ne obradjene crvene poruke, nastavljamo.
+0: 188	1: 410	2: 1829	3: 1325	4: 1268	5: 443	
+
+6: 1558	7: 1266	8: 408	9: 1042	U sistemu se nalazi ukupno 9737 bitkejkova
+16:40:55 - Stopping...
+16:40:55 - Sending message [s:9|id:60|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:67|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:87|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:61|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:95|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:94|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:100|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:98|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:86|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:77|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:104|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:83|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:58|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:74|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:64|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:70|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:91|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:92|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:59|t:TRANSACTION|r:8|mkno:2]
+16:40:55 - Sending message [s:9|id:79|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:78|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:105|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:89|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:102|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:73|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:69|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:66|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:88|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:63|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:84|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:62|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:57|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:97|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:96|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:103|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:65|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:81|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:82|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:76|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:99|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:93|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:101|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:71|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:90|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:75|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:106|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:72|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:80|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:85|t:TRANSACTION|r:8|mkno:2]
+16:40:56 - Sending message [s:9|id:68|t:TRANSACTION|r:8|mkno:2]

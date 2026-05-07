@@ -1,0 +1,9 @@
+pause 500
+bitcake_info
+pause 8000
+transaction_burst
+bitcake_info
+pause 10000
+transaction_burst
+
+stop
